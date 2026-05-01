@@ -1,0 +1,9 @@
+.idea/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+.DS_Store
